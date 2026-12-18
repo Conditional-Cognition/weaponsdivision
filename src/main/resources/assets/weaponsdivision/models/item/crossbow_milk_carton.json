@@ -1,0 +1,6 @@
+{
+    "parent": "weaponsdivision:item/crossbow_milk_bucket",
+    "textures": {
+        "layer0": "weaponsdivision:item/crossbow_milk_carton"
+    }
+}

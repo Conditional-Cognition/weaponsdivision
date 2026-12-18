@@ -1,0 +1,6 @@
+{
+    "parent": "minecraft:item/generated",
+    "textures": {
+        "layer0": "weaponsdivision:item/sub_zero_flash_emitter"
+    }
+}
