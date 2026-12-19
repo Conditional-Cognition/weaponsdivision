@@ -1,7 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "weaponsdivision:item/milk_carton_overlay",
-    "layer1": "minecraft:item/potion"
+    "layer0": "weaponsdivision:item/milk_carton"
   }
 }

@@ -73,3 +73,9 @@ https://conditional-cognition.github.io/GithubKnowMe/
     versionRange="${minecraft_version_range}"
     ordering="NONE"
     side="BOTH"
+[[dependencies.${mod_id}]]
+    modId = "farmersdelight"
+    type = "optional"
+    versionRange = "[1.2.4,)"
+    ordering = "AFTER"
+    side = "BOTH"
