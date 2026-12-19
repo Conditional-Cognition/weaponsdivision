@@ -86,8 +86,18 @@ public class MilkCartonItem extends ArrowItem {
 
         ItemStack result = super.finishUsingItem(stack, level, entity);
         if (entity instanceof Player player) {
-            return ItemUtils.createFilledResult(result, player, new ItemStack(Items.GLASS_BOTTLE));
+            return ItemUtils.createFilledResult(result, player, new ItemStack(Items.PAPER));
         }
         return result;
+    }
+
+    @Override
+    public boolean hasCraftingRemainingItem(ItemStack stack) {
+        return true;
+    }
+
+    @Override
+    public ItemStack getCraftingRemainingItem(ItemStack stack) {
+        return new ItemStack(Items.PAPER);
     }
 }
