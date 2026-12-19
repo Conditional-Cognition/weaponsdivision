@@ -85,8 +85,14 @@ public class MilkCartonItem extends ArrowItem {
         }
 
         ItemStack result = super.finishUsingItem(stack, level, entity);
-        if (entity instanceof Player player) {
-            return ItemUtils.createFilledResult(result, player, new ItemStack(Items.PAPER));
+        if (entity instanceof Player player && !player.hasInfiniteMaterials()) {
+            ItemStack paper = new ItemStack(Items.PAPER);
+            if (result.isEmpty()) {
+                return paper;
+            }
+            if (!player.getInventory().add(paper)) {
+                player.drop(paper, false);
+            }
         }
         return result;
     }
