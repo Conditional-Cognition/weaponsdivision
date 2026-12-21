@@ -1,0 +1,10 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "weaponsdivision:item/filled_syringe_blood"
+  },
+  "overrides": [
+    { "predicate": { "weaponsdivision:blood_type": 0.5 }, "model": "weaponsdivision:item/filled_syringe_blood" },
+    { "predicate": { "weaponsdivision:blood_type": 1.0 }, "model": "weaponsdivision:item/filled_syringe_undead" }
+  ]
+}

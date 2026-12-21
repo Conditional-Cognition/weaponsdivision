@@ -18,7 +18,8 @@ public abstract class CrossbowItemMixin {
         Predicate<ItemStack> original = cir.getReturnValue();
         cir.setReturnValue(original.or(stack ->
                 stack.getItem() instanceof MilkCartonItem ||
-                stack.getItem() instanceof SubZeroFlashEmitterItem
+                stack.getItem() instanceof SubZeroFlashEmitterItem ||
+                stack.getItem() instanceof BrimstoneBoltItem
         ));
     }
 }

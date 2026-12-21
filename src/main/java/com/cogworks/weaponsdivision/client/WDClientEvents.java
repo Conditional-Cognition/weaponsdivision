@@ -1,9 +1,12 @@
 package com.cogworks.weaponsdivision.client;
 
 import com.cogworks.weaponsdivision.client.renderer.BlueIcicleRenderer;
+import com.cogworks.weaponsdivision.items.BloodType;
+import com.cogworks.weaponsdivision.registry.WDDataComponents;
 import com.cogworks.weaponsdivision.registry.WDEntities;
 import com.cogworks.weaponsdivision.registry.WDItems;
 
+import net.minecraft.client.renderer.entity.NoopRenderer;
 import net.minecraft.client.renderer.entity.ThrownItemRenderer;
 import net.minecraft.client.renderer.item.ItemProperties;
 import net.minecraft.core.component.DataComponents;
@@ -24,13 +27,31 @@ public class WDClientEvents {
     public static void registerRenderers(EntityRenderersEvent.RegisterRenderers event) {
         event.registerEntityRenderer(WDEntities.BLUE_ICICLE, BlueIcicleRenderer::new);
         event.registerEntityRenderer(WDEntities.MILK_BUCKET_PROJECTILE, ThrownItemRenderer::new);
+        event.registerEntityRenderer(WDEntities.BRIMSTONE_BOLT, NoopRenderer::new);
     }
 
     @SubscribeEvent
     public static void onClientSetup(FMLClientSetupEvent event) {
         event.enqueueWork(() -> {
+            ItemProperties.register(
+                    WDItems.EMPTY_SYRINGE,
+                    ResourceLocation.withDefaultNamespace("pulling"),
+                    (stack, level, entity, seed) ->
+                            entity != null && entity.isUsingItem() && entity.getUseItem() == stack ? 1.0F : 0.0F
+            );
+            ItemProperties.register(
+                    WDItems.FILLED_SYRINGE,
+                    ResourceLocation.fromNamespaceAndPath("weaponsdivision", "blood_type"),
+                    (stack, level, entity, seed) -> {
+                        BloodType type = stack.get(WDDataComponents.BLOOD_TYPE);
+                        if (type == BloodType.UNDEAD) return 1.0F;
+                        if (type == BloodType.LIVING) return 0.5F;
+                        return 0.0F;
+                    }
+            );
             registerChargedPredicate("icicle", WDItems.SUB_ZERO_FLASH_EMITTER);
             registerChargedPredicate("milk_carton", WDItems.MILK_CARTON);
+            registerChargedPredicate("brimstone_bolt", WDItems.BRIMSTONE_BOLT);
         });
     }
 

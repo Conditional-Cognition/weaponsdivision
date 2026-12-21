@@ -16,6 +16,7 @@
     { "predicate": { "charged": 1 }, "model": "item/crossbow_arrow" },
     { "predicate": { "charged": 1, "firework": 1 }, "model": "item/crossbow_firework" },
     { "predicate": { "charged": 1, "weaponsdivision:icicle": 1 }, "model": "weaponsdivision:item/crossbow_blue_icicle" },
-    { "predicate": { "charged": 1, "weaponsdivision:milk_carton": 1 }, "model": "weaponsdivision:item/crossbow_milk_carton" }
+    { "predicate": { "charged": 1, "weaponsdivision:milk_carton": 1 }, "model": "weaponsdivision:item/crossbow_milk_carton" },
+    { "predicate": { "charged": 1, "weaponsdivision:brimstone_bolt": 1 }, "model": "weaponsdivision:item/crossbow_brimstone_bolt" }
   ]
 }

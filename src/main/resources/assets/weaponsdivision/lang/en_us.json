@@ -1,9 +1,29 @@
 {
   "itemGroup.weaponsdivision": "Weapons Division",
+
   "item.weaponsdivision.sub_zero_flash_emitter": "Sub-Zero Flash Emitter",
   "item.weaponsdivision.milk_carton": "Milk Carton",
+  "item.weaponsdivision.brimstone_bolt": "Brimstone Bolt",
+  "item.weaponsdivision.crimson_crystal": "Crimson Crystal",
+  "item.weaponsdivision.empty_syringe": "Empty Syringe",
+  "item.weaponsdivision.filled_syringe": "Filled Syringe",
+
+  "message.weaponsdivision.husk_no_bleed": "Enemies covered in sand will not bleed",
+  "blood_type.weaponsdivision.living": "Living",
+  "blood_type.weaponsdivision.undead": "Undead",
+  "tooltip.weaponsdivision.brimstone_bolt.effective": "Super effective against %s mobs",
+
   "effect.weaponsdivision.hyperfrozen": "Hyperfrozen",
   "effect.weaponsdivision.milk_soaked": "Milk Soaked",
   "entity.weaponsdivision.blue_icicle": "Blue Icicle",
-  "enchantment.weaponsdivision.deep_freeze": "Deep Freeze"
+  "entity.weaponsdivision.brimstone_bolt": "Brimstone Bolt",
+
+  "enchantment.weaponsdivision.deep_freeze": "Deep Freeze",
+
+  "death.attack.weaponsdivision.brimstone_bolt": "%1$s was pierced by %2$s's brimstone bolt",
+  "death.attack.weaponsdivision.brimstone_self_cost": "%1$s was bled hollow",
+  "death.attack.weaponsdivision.brimstone_self_cost.item": "%1$s was bled hollow by %3$s",
+
+  "item.weaponsdivision.item": "Item",
+  "end": "end"
 }

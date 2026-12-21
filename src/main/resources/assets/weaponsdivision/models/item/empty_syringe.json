@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "weaponsdivision:item/empty_syringe"
+  },
+  "overrides": [
+    { "predicate": { "pulling": 1 }, "model": "weaponsdivision:item/empty_syringe_use" }
+  ]
+}
